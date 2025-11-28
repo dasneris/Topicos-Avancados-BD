@@ -1,0 +1,201 @@
+id,categoria,modelo,status,placa,cor,combustivel,ativo
+0,Pick-up,Chevrolet S10,Alugado,ABC0000,Preto,Diesel,True
+1,Sedan,Honda City,Indisponível,ABC0001,Vermelho,Gasolina,True
+2,Compacto,Hyundai HB20,Em lavagem,ABC0002,Cinza,Álcool,True
+3,Compacto,Chevrolet Onix,Disponível,ABC0003,Azul,Diesel,True
+4,Econômico,Toyota Etios,Alugado,ABC0004,Dourado,Gasolina,True
+5,Pick-up,Fiat Toro,Indisponível,ABC0005,Branco,Elétrico,True
+6,Elétrico,Nissan Leaf,Em lavagem,ABC0006,Vermelho,Elétrico,True
+7,Utilitário,Fiat Strada,Em manutenção,ABC0007,Branco,Álcool,True
+8,Sedan,Volkswagen Virtus,Em lavagem,ABC0008,Dourado,Elétrico,True
+9,Compacto,Renault Kwid,Alugado,ABC0009,Verde,Diesel,True
+10,Sedan,Toyota Corolla,Indisponível,ABC0010,Preto,Elétrico,True
+11,Hatch,Ford Ka,Reservado,ABC0011,Dourado,Gasolina,True
+12,Premium,Volvo S60,Em manutenção,ABC0012,Preto,Gasolina,True
+13,Premium,Mercedes C180,Alugado,ABC0013,Preto,Elétrico,True
+14,Compacto,Fiat Palio,Reservado,ABC0014,Cinza,Elétrico,True
+15,Sedan,Toyota Corolla,Em manutenção,ABC0015,Prata,Elétrico,True
+16,Compacto,Chevrolet Onix,Em lavagem,ABC0016,Verde,Elétrico,True
+17,SUV,Jeep Compass,Em lavagem,ABC0017,Vermelho,Álcool,True
+18,Econômico,Fiat Mobi,Indisponível,ABC0018,Dourado,Elétrico,True
+19,Econômico,Fiat Argo,Em manutenção,ABC0019,Preto,Álcool,True
+20,Econômico,Toyota Etios,Alugado,ABC0020,Azul,Gasolina,True
+21,Sedan,Volkswagen Virtus,Em lavagem,ABC0021,Verde,Elétrico,True
+22,Compacto,Hyundai HB20,Indisponível,ABC0022,Vermelho,Elétrico,True
+23,Econômico,Fiat Mobi,Em lavagem,ABC0023,Dourado,Diesel,True
+24,Elétrico,Chevrolet Bolt,Em revisão,ABC0024,Vermelho,Elétrico,True
+25,Elétrico,BYD Dolphin,Em revisão,ABC0025,Vermelho,Elétrico,True
+26,Utilitário,Mercedes Sprinter,Em lavagem,ABC0026,Azul,Álcool,True
+27,Utilitário,Iveco Daily,Em manutenção,ABC0027,Vermelho,Álcool,True
+28,Compacto,Renault Kwid,Disponível,ABC0028,Preto,Diesel,True
+29,SUV,Chevrolet Tracker,Em manutenção,ABC0029,Verde,Diesel,True
+30,Compacto,Fiat Palio,Reservado,ABC0030,Preto,Diesel,True
+31,Hatch,Peugeot 208,Indisponível,ABC0031,Verde,Álcool,True
+32,SUV,Mitsubishi ASX,Reservado,ABC0032,Azul,Diesel,True
+33,Elétrico,Tesla Model 3,Disponível,ABC0033,Prata,Elétrico,True
+34,Econômico,Toyota Etios,Em lavagem,ABC0034,Prata,Gasolina,True
+35,SUV,Jeep Compass,Em revisão,ABC0035,Verde,Gasolina,True
+36,Pick-up,RAM 2500,Em revisão,ABC0036,Vermelho,Elétrico,True
+37,Utilitário,Mercedes Sprinter,Disponível,ABC0037,Cinza,Diesel,True
+38,Premium,Mercedes C180,Em lavagem,ABC0038,Preto,Elétrico,True
+39,Hatch,Chevrolet Celta,Alugado,ABC0039,Azul,Gasolina,True
+40,Econômico,Toyota Etios,Reservado,ABC0040,Cinza,Diesel,True
+41,Sedan,Hyundai HB20S,Disponível,ABC0041,Branco,Diesel,True
+42,SUV,Chevrolet Tracker,Disponível,ABC0042,Preto,Diesel,True
+43,Utilitário,Iveco Daily,Reservado,ABC0043,Verde,Elétrico,True
+44,Sedan,Volkswagen Virtus,Reservado,ABC0044,Vermelho,Elétrico,True
+45,SUV,Mitsubishi ASX,Reservado,ABC0045,Azul,Gasolina,True
+46,Sedan,Hyundai HB20S,Indisponível,ABC0046,Dourado,Elétrico,True
+47,Elétrico,Nissan Leaf,Em revisão,ABC0047,Verde,Elétrico,True
+48,Premium,BMW 320i,Disponível,ABC0048,Preto,Álcool,True
+49,Premium,Audi A4,Alugado,ABC0049,Verde,Gasolina,True
+50,SUV,Mitsubishi ASX,Em lavagem,ABC0050,Azul,Gasolina,True
+51,Elétrico,Tesla Model 3,Em revisão,ABC0051,Dourado,Elétrico,True
+52,Sedan,Volkswagen Virtus,Em revisão,ABC0052,Cinza,Gasolina,True
+53,SUV,Hyundai Creta,Em manutenção,ABC0053,Azul,Álcool,True
+54,Elétrico,Tesla Model 3,Disponível,ABC0054,Vermelho,Elétrico,True
+55,Sedan,Honda City,Em manutenção,ABC0055,Preto,Elétrico,True
+56,Hatch,Chevrolet Celta,Alugado,ABC0056,Verde,Gasolina,True
+57,Hatch,Peugeot 208,Em lavagem,ABC0057,Prata,Gasolina,True
+58,Econômico,Toyota Etios,Em manutenção,ABC0058,Prata,Gasolina,True
+59,Pick-up,Nissan Frontier,Em lavagem,ABC0059,Dourado,Álcool,True
+60,Sedan,Volkswagen Virtus,Disponível,ABC0060,Dourado,Diesel,True
+61,Utilitário,Mercedes Sprinter,Em revisão,ABC0061,Preto,Álcool,True
+62,Compacto,Renault Kwid,Em revisão,ABC0062,Vermelho,Diesel,True
+63,Utilitário,Mercedes Sprinter,Alugado,ABC0063,Vermelho,Álcool,True
+64,Econômico,Toyota Etios,Alugado,ABC0064,Preto,Gasolina,True
+65,Sedan,Honda City,Em lavagem,ABC0065,Verde,Gasolina,True
+66,Compacto,Citroën C3,Disponível,ABC0066,Azul,Álcool,True
+67,Elétrico,Nissan Leaf,Alugado,ABC0067,Verde,Elétrico,True
+68,Sedan,Honda City,Em lavagem,ABC0068,Dourado,Diesel,True
+69,Compacto,Citroën C3,Alugado,ABC0069,Prata,Gasolina,True
+70,Sedan,Hyundai Elantra,Reservado,ABC0070,Cinza,Gasolina,True
+71,Hatch,Chevrolet Celta,Disponível,ABC0071,Dourado,Gasolina,True
+72,Econômico,Fiat Argo,Em manutenção,ABC0072,Azul,Álcool,True
+73,Premium,Audi A4,Disponível,ABC0073,Cinza,Elétrico,True
+74,Elétrico,Chevrolet Bolt,Disponível,ABC0074,Preto,Elétrico,True
+75,Compacto,Chevrolet Onix,Em revisão,ABC0075,Branco,Elétrico,True
+76,Utilitário,Mercedes Sprinter,Em lavagem,ABC0076,Verde,Álcool,True
+77,Utilitário,Mercedes Sprinter,Indisponível,ABC0077,Preto,Elétrico,True
+78,SUV,Chevrolet Tracker,Alugado,ABC0078,Prata,Diesel,True
+79,Premium,BMW 320i,Em manutenção,ABC0079,Cinza,Álcool,True
+80,Sedan,Hyundai HB20S,Em lavagem,ABC0080,Cinza,Diesel,True
+81,SUV,Volkswagen T-Cross,Disponível,ABC0081,Preto,Diesel,True
+82,Econômico,Fiat Mobi,Em revisão,ABC0082,Verde,Gasolina,True
+83,Compacto,Citroën C3,Alugado,ABC0083,Azul,Elétrico,True
+84,Compacto,Citroën C3,Em manutenção,ABC0084,Dourado,Álcool,True
+85,SUV,Volkswagen T-Cross,Em lavagem,ABC0085,Branco,Elétrico,True
+86,Elétrico,Chevrolet Bolt,Em lavagem,ABC0086,Cinza,Elétrico,True
+87,Premium,Audi A4,Indisponível,ABC0087,Branco,Elétrico,True
+88,Elétrico,Volkswagen ID.4,Indisponível,ABC0088,Branco,Elétrico,True
+89,Utilitário,Fiorino Cargo,Alugado,ABC0089,Preto,Álcool,True
+90,Elétrico,Nissan Leaf,Em lavagem,ABC0090,Dourado,Elétrico,True
+91,Pick-up,Chevrolet S10,Reservado,ABC0091,Azul,Diesel,True
+92,Compacto,Citroën C3,Em lavagem,ABC0092,Prata,Álcool,True
+93,Premium,Mercedes C180,Em revisão,ABC0093,Vermelho,Elétrico,True
+94,Pick-up,Fiat Toro,Alugado,ABC0094,Cinza,Diesel,True
+95,Sedan,Hyundai HB20S,Em manutenção,ABC0095,Cinza,Diesel,True
+96,Sedan,Hyundai Elantra,Em lavagem,ABC0096,Azul,Álcool,True
+97,Premium,Audi A4,Em revisão,ABC0097,Azul,Elétrico,True
+98,Sedan,Hyundai Elantra,Em revisão,ABC0098,Verde,Diesel,True
+99,Utilitário,Fiorino Cargo,Em manutenção,ABC0099,Preto,Álcool,True
+100,Hatch,Kia Picanto,Em lavagem,ABC1000,Prata,Elétrico,True
+101,Elétrico,Chevrolet Bolt,Em revisão,ABC1001,Cinza,Elétrico,True
+102,Compacto,Fiat Palio,Disponível,ABC1002,Cinza,Elétrico,True
+103,Econômico,Toyota Etios,Disponível,ABC1003,Preto,Gasolina,True
+104,SUV,Jeep Compass,Disponível,ABC1004,Azul,Elétrico,True
+105,Elétrico,Volkswagen ID.4,Em lavagem,ABC1005,Preto,Elétrico,True
+106,SUV,Hyundai Creta,Em lavagem,ABC1006,Dourado,Gasolina,True
+107,SUV,Jeep Compass,Em manutenção,ABC1007,Branco,Diesel,True
+108,Elétrico,Chevrolet Bolt,Indisponível,ABC1008,Verde,Elétrico,True
+109,Compacto,Renault Kwid,Reservado,ABC1009,Branco,Gasolina,True
+110,Compacto,Citroën C3,Em manutenção,ABC1010,Azul,Gasolina,True
+111,Utilitário,Fiat Strada,Em lavagem,ABC1011,Prata,Gasolina,True
+112,Elétrico,Nissan Leaf,Em revisão,ABC1012,Verde,Elétrico,True
+113,SUV,Hyundai Creta,Disponível,ABC1013,Preto,Diesel,True
+114,Pick-up,Chevrolet S10,Em revisão,ABC1014,Vermelho,Diesel,True
+115,Hatch,Ford Ka,Indisponível,ABC1015,Vermelho,Elétrico,True
+116,Compacto,Citroën C3,Reservado,ABC1016,Azul,Álcool,True
+117,Hatch,Kia Picanto,Disponível,ABC1017,Preto,Diesel,True
+118,Sedan,Hyundai Elantra,Em lavagem,ABC1018,Dourado,Elétrico,True
+119,Hatch,Peugeot 208,Em lavagem,ABC1019,Dourado,Elétrico,True
+120,Sedan,Toyota Corolla,Em lavagem,ABC1020,Cinza,Elétrico,True
+121,Econômico,Fiat Argo,Disponível,ABC1021,Dourado,Elétrico,True
+122,Elétrico,Nissan Leaf,Disponível,ABC1022,Cinza,Elétrico,True
+123,SUV,Jeep Compass,Indisponível,ABC1023,Dourado,Gasolina,True
+124,SUV,Jeep Compass,Alugado,ABC1024,Branco,Álcool,True
+125,Pick-up,Fiat Toro,Indisponível,ABC1025,Verde,Álcool,True
+126,SUV,Volkswagen T-Cross,Reservado,ABC1026,Prata,Elétrico,True
+127,SUV,Hyundai Creta,Reservado,ABC1027,Dourado,Álcool,True
+128,Premium,Audi A4,Em revisão,ABC1028,Cinza,Gasolina,True
+129,Utilitário,Iveco Daily,Disponível,ABC1029,Prata,Diesel,True
+130,Compacto,Hyundai HB20,Em revisão,ABC1030,Branco,Álcool,True
+131,Econômico,Fiat Uno,Em revisão,ABC1031,Prata,Gasolina,True
+132,Pick-up,Chevrolet S10,Alugado,ABC1032,Azul,Álcool,True
+133,Compacto,Fiat Palio,Em manutenção,ABC1033,Verde,Diesel,True
+134,Pick-up,Toyota Hilux,Em lavagem,ABC1034,Branco,Elétrico,True
+135,Utilitário,Mercedes Sprinter,Em lavagem,ABC1035,Cinza,Elétrico,True
+136,Elétrico,Volkswagen ID.4,Em manutenção,ABC1036,Preto,Elétrico,True
+137,Pick-up,RAM 2500,Reservado,ABC1037,Prata,Álcool,True
+138,SUV,Hyundai Creta,Em manutenção,ABC1038,Azul,Álcool,True
+139,Econômico,Toyota Etios,Em revisão,ABC1039,Azul,Álcool,True
+140,SUV,Volkswagen T-Cross,Disponível,ABC1040,Azul,Elétrico,True
+141,Elétrico,Tesla Model 3,Indisponível,ABC1041,Prata,Elétrico,True
+142,Hatch,Chevrolet Celta,Disponível,ABC1042,Preto,Gasolina,True
+143,Econômico,Fiat Mobi,Reservado,ABC1043,Verde,Elétrico,True
+144,Hatch,Chevrolet Celta,Em manutenção,ABC1044,Verde,Elétrico,True
+145,Pick-up,Fiat Toro,Em manutenção,ABC1045,Branco,Diesel,True
+146,Sedan,Hyundai Elantra,Disponível,ABC1046,Vermelho,Álcool,True
+147,Compacto,Chevrolet Onix,Em revisão,ABC1047,Preto,Diesel,True
+148,Pick-up,RAM 2500,Em manutenção,ABC1048,Branco,Gasolina,True
+149,Utilitário,Iveco Daily,Em manutenção,ABC1049,Preto,Diesel,True
+150,Premium,Tesla Model 3,Alugado,ABC1050,Vermelho,Álcool,True
+151,Sedan,Honda City,Em manutenção,ABC1051,Azul,Diesel,True
+152,Utilitário,Iveco Daily,Em revisão,ABC1052,Cinza,Gasolina,True
+153,Pick-up,Nissan Frontier,Em revisão,ABC1053,Preto,Álcool,True
+154,Pick-up,Fiat Toro,Reservado,ABC1054,Cinza,Álcool,True
+155,Pick-up,Nissan Frontier,Reservado,ABC1055,Prata,Diesel,True
+156,Premium,Audi A4,Em lavagem,ABC1056,Prata,Álcool,True
+157,Sedan,Hyundai Elantra,Reservado,ABC1057,Verde,Gasolina,True
+158,Compacto,Fiat Palio,Indisponível,ABC1058,Dourado,Elétrico,True
+159,Premium,Tesla Model 3,Em manutenção,ABC1059,Dourado,Diesel,True
+160,Utilitário,Fiorino Cargo,Indisponível,ABC1060,Vermelho,Gasolina,True
+161,Elétrico,Chevrolet Bolt,Em lavagem,ABC1061,Branco,Elétrico,True
+162,Compacto,Fiat Palio,Disponível,ABC1062,Verde,Elétrico,True
+163,Compacto,Renault Kwid,Alugado,ABC1063,Preto,Diesel,True
+164,SUV,Mitsubishi ASX,Em revisão,ABC1064,Cinza,Elétrico,True
+165,Hatch,Ford Ka,Em lavagem,ABC1065,Branco,Gasolina,True
+166,Econômico,Honda Fit,Alugado,ABC1066,Dourado,Diesel,True
+167,Hatch,Ford Ka,Indisponível,ABC1067,Verde,Diesel,True
+168,Sedan,Honda City,Indisponível,ABC1068,Dourado,Gasolina,True
+169,Compacto,Hyundai HB20,Em revisão,ABC1069,Branco,Diesel,True
+170,Sedan,Toyota Corolla,Reservado,ABC1070,Branco,Diesel,True
+171,Premium,Mercedes C180,Alugado,ABC1071,Prata,Elétrico,True
+172,Sedan,Honda City,Reservado,ABC1072,Prata,Álcool,True
+173,Pick-up,Fiat Toro,Reservado,ABC1073,Verde,Elétrico,True
+174,Sedan,Volkswagen Virtus,Em lavagem,ABC1074,Verde,Gasolina,True
+175,SUV,Volkswagen T-Cross,Em lavagem,ABC1075,Azul,Diesel,True
+176,Econômico,Fiat Argo,Disponível,ABC1076,Azul,Diesel,True
+177,SUV,Hyundai Creta,Indisponível,ABC1077,Cinza,Gasolina,True
+178,Econômico,Fiat Mobi,Em manutenção,ABC1078,Prata,Gasolina,True
+179,SUV,Volkswagen T-Cross,Alugado,ABC1079,Branco,Elétrico,True
+180,Sedan,Toyota Corolla,Indisponível,ABC1080,Dourado,Diesel,True
+181,Premium,Mercedes C180,Em manutenção,ABC1081,Prata,Álcool,True
+182,Utilitário,Fiat Strada,Reservado,ABC1082,Preto,Álcool,True
+183,Econômico,Fiat Argo,Em manutenção,ABC1083,Vermelho,Gasolina,True
+184,Pick-up,Chevrolet S10,Indisponível,ABC1084,Prata,Gasolina,True
+185,SUV,Hyundai Creta,Disponível,ABC1085,Prata,Álcool,True
+186,Compacto,Citroën C3,Em revisão,ABC1086,Dourado,Diesel,True
+187,Pick-up,Nissan Frontier,Disponível,ABC1087,Verde,Gasolina,True
+188,Utilitário,Fiorino Cargo,Alugado,ABC1088,Preto,Gasolina,True
+189,Hatch,Ford Ka,Em revisão,ABC1089,Dourado,Diesel,True
+190,Compacto,Fiat Palio,Reservado,ABC1090,Vermelho,Álcool,True
+191,Pick-up,Chevrolet S10,Em revisão,ABC1091,Branco,Gasolina,True
+192,SUV,Mitsubishi ASX,Em manutenção,ABC1092,Preto,Elétrico,True
+193,SUV,Hyundai Creta,Disponível,ABC1093,Prata,Diesel,True
+194,Hatch,Ford Ka,Disponível,ABC1094,Verde,Álcool,True
+195,Elétrico,Nissan Leaf,Disponível,ABC1095,Verde,Elétrico,True
+196,Hatch,Volkswagen Gol,Em manutenção,ABC1096,Dourado,Diesel,True
+197,Hatch,Ford Ka,Disponível,ABC1097,Branco,Diesel,True
+198,Hatch,Peugeot 208,Reservado,ABC1098,Dourado,Gasolina,True
+199,Econômico,Fiat Argo,Em revisão,ABC1099,Dourado,Diesel,True
